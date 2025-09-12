@@ -219,8 +219,8 @@
 
         .bias-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 24px;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
         }
 
         .bias-item {
@@ -342,7 +342,7 @@
                     <p>En ML : <code>model.fit(X, y)</code><br>
                     X = données d'entrée<br>
                     y = résultats attendus<br>
-                    Pour les LLMs : X = texte, y = mot suivant</p>
+                    Pour les LLMs : X = texte, y = les probas des mots suivants</p>
                 </div>
                 <div class="theory-card">
                     <h3>Paramètres figés</h3>
@@ -416,6 +416,13 @@
                     <div>
                         <strong>Réduction probabiliste</strong>
                         <br><small>(toujours la réponse la plus attendue)</small>
+                    </div>
+                </div>
+                <div class="bias-item">
+                    <div class="bias-icon">🗂️</div>
+                    <div>
+                        <strong>Contenus d'origine</strong>
+                        <br><small>(les données d'entraînement sont déjà biaisées)</small>
                     </div>
                 </div>
             </div>
